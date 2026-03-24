@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlobalMart | International E-Commerce</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">GlobalMart</h1>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="pages/catalog.html">Catalog</a></li>
+        <li><a href="pages/about.html">About</a></li>
+        <li><a href="pages/shipping.html">Shipping</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+      </ul>
+      <button class="hamburger">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <h1>Welcome the GlobalMart</h1>
+      <p>Premium products from around the world, delivered to your doorstep</p>
+      <a href="pages/catalog.html" class="btn-primary">Shop Now</a>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured">
+      <h2>Featured Products</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="images/product1.jpg" alt="Premium Headphones" onerror="this.src='https://via.placeholder.com/300x300?text=Headphones'">
+          <h3>Wireless Headphones</h3>
+          <p class="price">$199.99</p>
+        </div>
+        <div class="card">
+          <img src="images/product2.jpg" alt="Smart Watch" onerror="this.src='https://via.placeholder.com/300x300?text=Smart+Watch'">
+          <h3>Fitness Watch</h3>
+          <p class="price">$149.99</p>
+        </div>
+        <div class="card">
+          <img src="images/product3.jpg" alt="Designer Bag" onerror="this.src='https://via.placeholder.com/300x300?text=Designer+Bag'">
+          <h3>Eco Leather Bag</h3>
+          <p class="price">$89.99</p>
+        </div>
+        <div class="card">
+          <img src="images/product4.jpg" alt="Wireless Speaker" onerror="this.src='https://via.placeholder.com/300x300?text=Speaker'">
+          <h3>Bluetooth Speaker</h3>
+          <p class="price">$79.99</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo Video -->
+    <section class="promo">
+      <h2>Why Shop With Us?</h2>
+      <div class="video-container">
+        <iframe 
+          width="560" 
+          height="315" 
+          src="https://www.youtube.com/embed/t3Yf75xtDNg?si=jR5uz4ZqY048Dz-N" 
+          title="GlobalMart Promotional Video" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          referrerpolicy="strict-origin-when-cross-origin" 
+          allowfullscreen>
+        </iframe>
+      </div>
+      <p>Discover the GlobalMart experience</p>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+      <h2>Why Choose GlobalMart</h2>
+      <div class="grid">
+        <div class="card"><h3>🌍 Worldwide Shipping</h3><p>We ship to 200+ countries</p></div>
+        <div class="card"><h3>🔒 Secure Payments</h3><p>Safe, encrypted transactions</p></div>
+        <div class="card"><h3>🔄 Easy Returns</h3><p>30-day money-back guarantee</p></div>
+        <div class="card"><h3>💬 24/7 Support</h3><p>Always here to help</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>GlobalMart</strong> — Your gateway to global shopping</p>
+    <p>&copy; 2026 GlobalMart. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+  </script>
+</body>
+</html>

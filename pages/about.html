@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlobalMart | About the Brand</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">GlobalMart</h1>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="catalog.html">Catalog</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="shipping.html">Shipping</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="hamburger">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>About GlobalMart</h1>
+      <p>Connecting shoppers with quality products worldwide</p>
+    </section>
+
+    <section class="brand-story">
+      <h2>Our Story</h2>
+      <p>Founded in 2020, GlobalMart’s mission is to bring the best products from around the world to everyone. From a small warehouse, we’ve grown into a platform serving customers in 200+ countries.</p>
+      <img src="../images/warehouse.jpg" alt="GlobalMart Warehouse" onerror="this.src='https://via.placeholder.com/500x400?text=Warehouse'">
+    </section>
+
+    <section class="values">
+      <h2>Our Values</h2>
+      <div class="grid">
+        <div class="card"><h3>Quality First</h3><p>We carefully select and test every product.</p></div>
+        <div class="card"><h3>Customer Centric</h3><p>Your satisfaction is our top priority.</p></div>
+        <div class="card"><h3>Sustainability</h3><p>Committed to eco‑friendly practices.</p></div>
+        <div class="card"><h3>Innovation</h3><p>Constantly improving to serve you better.</p></div>
+      </div>
+    </section>
+
+    <section class="global-presence">
+      <h2>Our Global Presence</h2>
+      <img src="../images/world-map.png" alt="World Map" onerror="this.src='https://via.placeholder.com/800x400?text=Global+Operations'">
+      <table class="presence-table">
+        <thead>
+          <tr>
+            <th>Region</th>
+            <th>Countries</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>North America</strong></td>
+            <td>USA, Canada, Mexico</td>
+          </tr>
+          <tr>
+            <td><strong>Europe</strong></td>
+            <td>UK, Germany, France, Italy, Spain</td>
+          </tr>
+          <tr>
+            <td><strong>Asia</strong></td>
+            <td>Japan, South Korea, China, Singapore</td>
+          </tr>
+          <tr>
+            <td><strong>Australia & Oceania</strong></td>
+            <td>Australia, New Zealand</td>
+           </tr>
+          <tr>
+            <td><strong>South America</strong></td>
+            <td>Brazil, Argentina, Chile</td>
+           </tr>
+          <tr>
+            <td><strong>Middle East</strong></td>
+            <td>UAE, Saudi Arabia</td>
+           </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="partners">
+      <h2>Our Partners</h2>
+      <table class="partners-table">
+        <thead>
+          <tr>
+            <th>Partner</th>
+            <th>Service</th>
+            <th>Website</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>FedEx</strong></td>
+            <td>Global Shipping & Logistics</td>
+            <td><a href="#">fedex.com</a></td>
+          </tr>
+          <tr>
+            <td><strong>DHL</strong></td>
+            <td>International Express Delivery</td>
+            <td><a href="#">dhl.com</a></td>
+           </tr>
+          <tr>
+            <td><strong>UPS</strong></td>
+            <td>Package Delivery & Supply Chain</td>
+            <td><a href="#">ups.com</a></td>
+           </tr>
+          <tr>
+            <td><strong>PayPal</strong></td>
+            <td>Secure Online Payments</td>
+            <td><a href="#">paypal.com</a></td>
+           </tr>
+          <tr>
+            <td><strong>Stripe</strong></td>
+            <td>Payment Processing</td>
+            <td><a href="#">stripe.com</a></td>
+           </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="gallery">
+      <h2>Office & Products Gallery</h2>
+      <div class="grid">
+        <img src="../images/office1.jpg" alt="Office" onerror="this.src='https://via.placeholder.com/400x300?text=Office'">
+        <img src="../images/office2.jpg" alt="Team Meeting" onerror="this.src='https://via.placeholder.com/400x300?text=Team'">
+        <img src="../images/products-showcase.jpg" alt="Products" onerror="this.src='https://via.placeholder.com/400x300?text=Products'">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>GlobalMart</strong> — Your gateway to global shopping</p>
+    <p>&copy; 2026 GlobalMart. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+  </script>
+</body>
+</html>

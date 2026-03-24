@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlobalMart | Shipping Information</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">GlobalMart</h1>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="catalog.html">Catalog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="shipping.html" class="active">Shipping</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="hamburger">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Shipping Information</h1>
+      <p>Fast, reliable shipping to your doorstep</p>
+    </section>
+
+    <section class="shipping-options">
+      <h2>Shipping Options</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Standard Shipping</h3>
+          <p class="price">$5.99</p>
+          <p>Delivery in 7–14 business days</p>
+          <ul><li>Tracking included</li><li>Available worldwide</li></ul>
+        </div>
+        <div class="card">
+          <h3>Express Shipping</h3>
+          <p class="price">$15.99</p>
+          <p>Delivery in 3–5 business days</p>
+          <ul><li>Priority handling</li><li>Real-time tracking</li><li>Insurance included</li></ul>
+        </div>
+        <div class="card">
+          <h3>Premium Express</h3>
+          <p class="price">$29.99</p>
+          <p>Delivery in 1–2 business days</p>
+          <ul><li>24/7 support</li><li>Full insurance</li><li>Signature required</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="shipping-info">
+      <h2>International Shipping</h2>
+      <div class="grid">
+        <div class="card"><h3>🌍 Countries We Ship To</h3><p>200+ countries worldwide.</p></div>
+        <div class="card"><h3>📦 Customs & Duties</h3><p>Import taxes and fees may apply.</p></div>
+        <div class="card"><h3>⏱️ Order Processing</h3><p>Processed within 24–48 hours.</p></div>
+        <div class="card"><h3>🔄 Returns & Exchanges</h3><p>30‑day return policy.</p></div>
+      </div>
+    </section>
+
+    <section class="shipping-list">
+      <h2>Rates by Region</h2>
+      <div class="table-container">
+        <table class="shipping-table">
+          <thead>
+            <tr>
+              <th>Region</th>
+              <th>Standard Shipping</th>
+              <th>Express Shipping</th>
+              <th>Estimated Delivery</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>North America</strong></td>
+              <td class="price-cell">$5.99</td>
+              <td class="price-cell">$12.99</td>
+              <td>3–10 business days</td>
+            </tr>
+            <tr>
+              <td><strong>Europe</strong></td>
+              <td class="price-cell">$6.99</td>
+              <td class="price-cell">$14.99</td>
+              <td>4–12 business days</td>
+            </tr>
+            <tr>
+              <td><strong>Asia Pacific</strong></td>
+              <td class="price-cell">$4.99</td>
+              <td class="price-cell">$11.99</td>
+              <td>3–10 business days</td>
+            </tr>
+            <tr>
+              <td><strong>Rest of World</strong></td>
+              <td class="price-cell">$8.99</td>
+              <td class="price-cell">$19.99</td>
+              <td>7–14 business days</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">*All prices are in USD. Shipping times may vary based on customs processing.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>GlobalMart</strong> — Your gateway to global shopping</p>
+    <p>&copy; 2026 GlobalMart. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+  </script>
+</body>
+</html>
